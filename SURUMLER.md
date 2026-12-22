@@ -1,5 +1,9 @@
 # Sürümler
 
+## 0.1.0-beta.2 (22.12.2026)
+
+- Yazıcı bağlanırken uygulama kapatılırsa bağlantı artık yarım kalmıyor. Önce iş biter, sonra uygulama kapanır.
+
 ## 0.1.0-beta.1 (22.12.2026)
 
 İlk deneme sürümü.
