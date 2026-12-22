@@ -1,5 +1,11 @@
 # Sürümler
 
+## 0.1.0-beta.4 (22.12.2026)
+
+- Yönetim'e ilk geçişte beklemiyorsun: Dükkân açılınca arkada hazırlanıyor.
+- Uygulama daha çabuk açılıyor. Bağlantılar pencere hazırlanırken kuruluyor.
+- Yönetim ekranda değilken kendini yenilemiyor, bilgisayarı ve sunucuyu yormuyor. Dükkân'ın sipariş uyarısı eskisi gibi hep açık.
+
 ## 0.1.0-beta.3 (22.12.2026)
 
 - Uygulamanın adı artık **Yıkat**.
