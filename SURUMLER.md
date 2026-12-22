@@ -1,0 +1,14 @@
+# Sürümler
+
+## 0.1.0-beta.1 (22.12.2026)
+
+İlk deneme sürümü.
+
+- Dükkân paneli ve Yönetim tek uygulamada. E-posta koduyla bir kez giriş yapınca ikisi de açılır.
+- Yeni sipariş gelince bildirim ve ses. Bekleyen sipariş sayısı Dock'ta görünür. Pencereyi kapatsan da uygulama çalışmaya devam eder.
+- İnternet kesilir ya da sipariş ekranı cevap vermezse uygulama bunu söyler, siparişler sessizce kaçmaz.
+- Fişler doğrudan uygulamadan basılır. Yazıcıyı Ayarlar › Yazıcı bölümünden bağla.
+- Kasadaki bilgisayar için ayrı ayarlar var (Ayarlar › Kasa bilgisayarı): uygulama hep açık kalır, dükkân açıkken bilgisayar uyumaz, istersen tam ekran çalışır.
+- Yeni sürümler kendiliğinden iner.
+
+macOS 13 veya daha yenisi gerekiyor.
